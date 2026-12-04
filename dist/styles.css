@@ -16,3 +16,41 @@ button:active,.text-link:active{opacity:.72}button:focus-visible{outline-offset:
 @media(max-width:800px){html:not(.js) .sidebar{position:relative;flex-wrap:wrap}html:not(.js) .sidebar nav{position:static;width:100%;max-height:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding:0;border:0}html:not(.js) .menu-toggle{display:none}html:not(.js) .hero{padding-top:2rem}}
 @media(max-width:800px){.system-scene figcaption{bottom:0}.scene-fallback{bottom:1.5rem}}
 .scene-fallback img{position:absolute;inset:0;min-height:0;max-height:100%;width:100%;height:100%}.rail-bottom button{min-width:44px}
+
+.hvac-offer .section-top {
+  margin-bottom: clamp(1.5rem, 5vw, 4rem);
+}
+
+.hvac-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 4vw, 4rem);
+}
+
+.hvac-layout h2 {
+  max-width: 17ch;
+  font-size: clamp(2.15rem, 4vw, 5rem);
+}
+
+.hvac-copy {
+  max-width: 58ch;
+  color: var(--muted);
+}
+
+.hvac-copy p + p {
+  margin-top: 1.125rem;
+}
+
+.hvac-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.5rem;
+  margin-top: 1rem;
+  color: var(--fg);
+}
+
+@media (max-width: 800px) {
+  .hvac-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
